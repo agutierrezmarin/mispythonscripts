@@ -1,0 +1,66 @@
+======================================================================
+REPORTE DE REPARACIÓN DE ARCHIVOS MP3
+======================================================================
+Fecha:              2026-08-01 11:13:34
+Directorio escaneado: /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras
+Modo:               EJECUCIÓN REAL
+Total analizados:   10
+----------------------------------------------------------------------
+  CUARENTENA     : 10
+----------------------------------------------------------------------
+
+DETALLE POR ARCHIVO
+======================================================================
+
+Archivo:   /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/01 - Muevan Las Industrias.mp3
+Estado inicial: No se pudo leer metadata/duración (archivo posiblemente corrupto)
+Acción:    CUARENTENA
+Resultado: ffmpeg reencode no generó un archivo válido — movido a /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/cuarentena/01 - Muevan Las Industrias.mp3
+----------------------------------------------------------------------
+Archivo:   /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/02 - Por Que No Se Van.mp3
+Estado inicial: No se pudo leer metadata/duración (archivo posiblemente corrupto)
+Acción:    CUARENTENA
+Resultado: ffmpeg reencode no generó un archivo válido — movido a /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/cuarentena/02 - Por Que No Se Van.mp3
+----------------------------------------------------------------------
+Archivo:   /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/03 - El Baile De Los Que Sobran.mp3
+Estado inicial: No se pudo leer metadata/duración (archivo posiblemente corrupto)
+Acción:    CUARENTENA
+Resultado: ffmpeg reencode no generó un archivo válido — movido a /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/cuarentena/03 - El Baile De Los Que Sobran.mp3
+----------------------------------------------------------------------
+Archivo:   /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/04 - Estar Solo.mp3
+Estado inicial: No se pudo leer metadata/duración (archivo posiblemente corrupto)
+Acción:    CUARENTENA
+Resultado: ffmpeg reencode no generó un archivo válido — movido a /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/cuarentena/04 - Estar Solo.mp3
+----------------------------------------------------------------------
+Archivo:   /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/05 - Exijo Ser Un Heroe.mp3
+Estado inicial: No se pudo leer metadata/duración (archivo posiblemente corrupto)
+Acción:    CUARENTENA
+Resultado: ffmpeg reencode no generó un archivo válido — movido a /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/cuarentena/05 - Exijo Ser Un Heroe.mp3
+----------------------------------------------------------------------
+Archivo:   /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/06 - Quieren Dinero.mp3
+Estado inicial: No se pudo leer metadata/duración (archivo posiblemente corrupto)
+Acción:    CUARENTENA
+Resultado: ffmpeg reencode no generó un archivo válido — movido a /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/cuarentena/06 - Quieren Dinero.mp3
+----------------------------------------------------------------------
+Archivo:   /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/07 - Por Favor.mp3
+Estado inicial: No se pudo leer metadata/duración (archivo posiblemente corrupto)
+Acción:    CUARENTENA
+Resultado: ffmpeg reencode no generó un archivo válido — movido a /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/cuarentena/07 - Por Favor.mp3
+----------------------------------------------------------------------
+Archivo:   /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/08 - Por Que Los Ricos.mp3
+Estado inicial: No se pudo leer metadata/duración (archivo posiblemente corrupto)
+Acción:    CUARENTENA
+Resultado: ffmpeg reencode no generó un archivo válido — movido a /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/cuarentena/08 - Por Que Los Ricos.mp3
+----------------------------------------------------------------------
+Archivo:   /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/09 - Una Mujer Que No Llame La Atencion.mp3
+Estado inicial: No se pudo leer metadata/duración (archivo posiblemente corrupto)
+Acción:    CUARENTENA
+Resultado: ffmpeg reencode no generó un archivo válido — movido a /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/cuarentena/09 - Una Mujer Que No Llame La Atencion.mp3
+----------------------------------------------------------------------
+Archivo:   /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/10 - Independencia Cultural.mp3
+Estado inicial: No se pudo leer metadata/duración (archivo posiblemente corrupto)
+Acción:    CUARENTENA
+Resultado: ffmpeg reencode no generó un archivo válido — movido a /media/alejandro/EFBF-B9EA/Music/Los Prisioneros/1986 - Pateando Piedras/cuarentena/10 - Independencia Cultural.mp3
+----------------------------------------------------------------------
+
+Archivos íntegros (sin cambios): 0
